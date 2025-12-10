@@ -1,7 +1,7 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
-dados=pd.read_csv('C:/Users/Guilherme/Desktop/machine learning python/diabetes.csv')
+dados=pd.read_csv('C:/Users/Guilherme/Desktop/machine learning python/pipeline_diabetes.py/data/diabetes.csv')
 target_column = 'Outcome'
 x=dados.drop(target_column,axis=1)
 y=dados[target_column]
@@ -27,3 +27,4 @@ print(f"\nPrevisão: {'Tem diabetes' if previsao_exemplo[0] == 1 else 'Não tem 
 print(f"Probabilidade: {probabilidade_exemplo[0][1]:.2%} de ter diabetes")
 print(f"Valor real: {'Tem diabetes' if y_teste.iloc[0] == 1 else 'Não tem diabetes'}")
 print(f"Acurácia do modelo no conjunto de treino: {resultado:.2%}")
+
